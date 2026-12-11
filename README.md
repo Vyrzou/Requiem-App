@@ -1,0 +1,82 @@
+# Requiem
+
+*Sound beyond silence.*
+
+A dark, gothic music player for Windows. Search any song, build playlists, read synced lyrics, and show what you're listening to on Discord. Songs stream through YouTube's player, and Requiem can also play your own music files.
+
+![Requiem](screenshot.png)
+
+## Download and install
+
+1. Open the [**Releases page**](https://github.com/Vyrzou/Requiem-App/releases/latest).
+2. Download one of these:
+   - **`Requiem-Setup-x.y.z.exe`** (recommended). Installs Requiem for your user account in a few seconds and adds it to the Start menu and desktop. No admin rights needed.
+   - **`Requiem-Portable-x.y.z.exe`**. A single file that runs without installing. Put it anywhere, for example on a USB stick.
+3. Run it. If Windows shows **"Windows protected your PC"**, click **More info**, then **Run anyway**. Requiem isn't code-signed, because a signing certificate costs money every year. The warning goes away after the first run.
+
+There's nothing else to set up. Discord status, the taskbar widget and everything else work straight away.
+
+**Requirements:** Windows 10 or 11 (64-bit) and an internet connection for streaming.
+
+## Features
+
+- **Music playback.** Search songs, albums and artists, with cover art and details from Apple Music. Playback includes crossfade, shuffle, repeat, speed control, a sleep timer and autoplay of similar songs.
+- **Playlists and library.** Liked Songs, playlists and folders, with your own playlist pictures, plus listening history and mixes. New users start with a few example playlists.
+- **Playlist converter.** Paste a public playlist link from Spotify, Apple Music, YouTube, Deezer, Tidal, Amazon Music, Pandora, SoundCloud or Audiomack, or paste a plain list of songs.
+- **Synced lyrics.** Full-window now-playing screen with lyrics that scroll along with the song, and a blended full-bleed view.
+- **Your own music.** Drop MP3, M4A, FLAC, WAV, OGG or Opus files into `Documents\Requiem Music`. They show up under **My Music**, and any playlist song you own plays from your file instead of streaming.
+- **Discord Rich Presence.** Shows *Listening to Requiem* on your profile with the song, artist, album cover, a progress bar and a paused badge. Friends get a **Get song** button.
+- **Taskbar widget.** A small player on the Windows taskbar. Hover for controls, scroll to change the volume, right-click to move it. It can optionally stay visible over full-screen games.
+- **Sound.** 6-band equalizer with presets, volume normalizing, volume levels and mono audio.
+- **Look and feel.** White Mode, Dark Mode, Requiem and Gothic themes, custom colors, interface size, and tilting covers.
+- **Tray and startup.** Keeps playing from the tray when closed, can start with Windows (optionally hidden) and can stay always on top. Works with your keyboard's media keys.
+
+### Keyboard shortcuts
+
+| Key | Action |
+|---|---|
+| Space | Play / pause |
+| Left / Right | Seek 5 seconds |
+| Ctrl + Left / Right | Previous / next song |
+| M | Mute |
+| Ctrl + F | Search |
+| Alt + Left / Right | Back / forward |
+| Esc | Leave the now-playing or blended view |
+
+## Discord status
+
+Discord status is on by default. It needs the **Discord desktop app** running on the same PC, because the browser version of Discord can't receive it. If Discord isn't open, Requiem waits quietly and connects as soon as you start Discord. Nothing breaks and no errors pop up.
+
+You can turn it off, or check whether it's connected, in **Settings → Discord status**.
+
+## Troubleshooting
+
+**My Discord status doesn't show**
+- Make sure the Discord desktop app is open, not Discord in a browser.
+- In Discord, go to **Settings → Activity Privacy** and turn on **Share your detected activities with others**.
+- Check **Settings → Discord status** in Requiem. It should say *Connected to Discord*.
+- If you run Discord as administrator, run Requiem the same way, or neither as admin.
+
+**A song plays the wrong version or won't start.** Click **Wrong song? Try another version** under the song in the right-hand panel.
+
+**An ad plays first.** Songs stream through YouTube, which sometimes plays an ad before them.
+
+**"No internet connection" or searches fail.** Check your connection. If you searched a lot very quickly, wait a minute, because the music catalog limits how often you can search.
+
+**The X button doesn't quit Requiem.** This is on purpose: the music keeps playing from the tray icon by the clock. To quit fully, right-click the tray icon and choose **Quit Requiem**, or turn off **Settings → Keep playing when closed**.
+
+**The taskbar widget is missing.** It hides while a full-screen game or video is open. Check **Settings → Taskbar widget**, or turn on **Show over full screen**.
+
+**Updating.** Download the newer Setup file and run it. Your playlists and settings are kept.
+
+**Where's my data?** Playlists, likes and settings are stored in `%APPDATA%\Requiem`. Uninstalling keeps this folder, so delete it yourself if you want a clean start. The portable version uses the same folder.
+
+**Uninstalling.** Go to **Windows Settings → Apps → Installed apps → Requiem → Uninstall**.
+
+## Privacy
+
+Requiem has no accounts, no tracking and no server of its own. Your library stays on your PC. It talks only to the services it plays and looks up music from: YouTube, Apple's iTunes Search, Deezer, LRCLIB, lyrics.ovh, the public playlist pages you paste, and the Discord app on your own computer.
+
+## Licence
+
+Copyright (c) 2026 Vyrzou. All rights reserved. Requiem is free to download and use, but it isn't open source: please don't copy, modify or redistribute it. See [LICENSE](LICENSE).
