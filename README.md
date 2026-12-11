@@ -29,6 +29,7 @@ There's nothing else to set up. Discord status, the taskbar widget and everythin
 - **Taskbar widget.** A small player on the Windows taskbar. Hover for controls, scroll to change the volume, right-click to move it. It can optionally stay visible over full-screen games.
 - **Sound.** 6-band equalizer with presets, volume normalizing, volume levels and mono audio.
 - **Look and feel.** White Mode, Dark Mode, Requiem and Gothic themes, custom colors, interface size, and tilting covers.
+- **Auto-update.** Checks GitHub for new versions, downloads them in the background and shows an Update button.
 - **Tray and startup.** Keeps playing from the tray when closed, can start with Windows (optionally hidden) and can stay always on top. Works with your keyboard's media keys.
 
 ### Keyboard shortcuts
@@ -57,6 +58,9 @@ You can turn it off, or check whether it's connected, in **Settings → Discord 
 - Check **Settings → Discord status** in Requiem. It should say *Connected to Discord*.
 - If you run Discord as administrator, run Requiem the same way, or neither as admin.
 
+**Discord shows Requiem twice (also as "Playing" with a ? icon)**
+Discord sometimes mistakes apps for games. In Discord, go to **User Settings → Registered Games** and remove Requiem from the list. The *Listening to Requiem* card stays.
+
 **A song plays the wrong version or won't start.** Click **Wrong song? Try another version** under the song in the right-hand panel.
 
 **An ad plays first.** Songs stream through YouTube, which sometimes plays an ad before them.
@@ -65,9 +69,9 @@ You can turn it off, or check whether it's connected, in **Settings → Discord 
 
 **The X button doesn't quit Requiem.** This is on purpose: the music keeps playing from the tray icon by the clock. To quit fully, right-click the tray icon and choose **Quit Requiem**, or turn off **Settings → Keep playing when closed**.
 
-**The taskbar widget is missing.** It hides while a full-screen game or video is open. Check **Settings → Taskbar widget**, or turn on **Show over full screen**.
+**The taskbar widget is missing.** It sits only in empty taskbar space, so on a very full taskbar it may move or get narrower. It also hides while a full-screen game or video is open. Check **Settings → Taskbar widget**, or turn on **Show over full screen**.
 
-**Updating.** Download the newer Setup file and run it. Your playlists and settings are kept.
+**Updating.** Requiem updates itself. When a new version is ready, an **Update** button appears at the bottom of the sidebar, and **Settings → Updates** can check by hand. Press it and Requiem restarts on the new version, keeping your playlists and settings. The portable version can't replace itself, so its button opens the download page instead.
 
 **Where's my data?** Playlists, likes and settings are stored in `%APPDATA%\Requiem`. Uninstalling keeps this folder, so delete it yourself if you want a clean start. The portable version uses the same folder.
 
