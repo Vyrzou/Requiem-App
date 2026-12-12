@@ -20,7 +20,7 @@ There's nothing else to set up. Discord status, the taskbar widget and everythin
 
 ## Features
 
-- **Music playback.** Search songs, albums and artists, with cover art and details from Apple Music. Playback includes crossfade, shuffle, repeat, speed control, a sleep timer and autoplay of similar songs.
+- **Music playback.** Search songs, albums and artists, with cover art and details from Apple Music. Filter results to Songs, Albums or Artists, and sort by Relevance, Top (most played), Newest, Oldest or A to Z. Playback includes crossfade, shuffle, repeat, speed control, a sleep timer and autoplay of similar songs.
 - **Playlists and library.** Liked Songs, playlists and folders, with your own playlist pictures, plus listening history and mixes. New users start with a few example playlists.
 - **Playlist converter.** Paste a public playlist link from Spotify, Apple Music, YouTube, Deezer, Tidal, Amazon Music, Pandora, SoundCloud or Audiomack, or paste a plain list of songs.
 - **Synced lyrics.** Full-window now-playing screen with lyrics that scroll along with the song, and a blended full-bleed view.
