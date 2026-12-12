@@ -22,6 +22,7 @@ There's nothing else to set up. Discord status, the taskbar widget and everythin
 
 - **Music playback.** Search songs, albums and artists, with cover art and details from Apple Music. Filter results to Songs, Albums or Artists, and sort by Relevance, Popular, Most played (by you), Played before, Newest, Oldest or A to Z. Playback includes crossfade, shuffle, repeat, speed control, a sleep timer and autoplay of similar songs.
 - **Daily Discover and Forgotten Favorites.** Daily Discover finds new songs like the ones you love, fresh every day. Forgotten Favorites brings back songs you played a lot but haven't heard in a while.
+- **A Home page to scroll.** Home shows your playlists, your mixes, today's new songs, forgotten favourites, playlists for 16 genres (Pop, Hip-Hop, Rock, Metal, K-Pop and more, the biggest songs in each right now), then the top songs and albums.
 - **Playlists and library.** Liked Songs, playlists and folders, with your own playlist pictures, plus listening history and mixes. New users start with a few example playlists.
 - **Playlist converter.** Paste a public playlist link from Spotify, Apple Music, YouTube, Deezer, Tidal, Amazon Music, Pandora, SoundCloud or Audiomack, or paste a plain list of songs.
 - **Synced lyrics.** Full-window now-playing screen with lyrics that scroll along with the song, and a blended full-bleed view.
