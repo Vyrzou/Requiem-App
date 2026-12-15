@@ -12,7 +12,7 @@ A dark, gothic music player for Windows. Search any song, build playlists, follo
 
 Windows 10 and 11
 
-https://github.com/user-attachments/assets/0a7f4c95-0d6e-43f0-b28f-6f7e953e0362
+https://github.com/user-attachments/assets/184f2d58-3626-4766-bf2e-a953654fc8b7
 
 </div>
 
@@ -24,7 +24,7 @@ https://github.com/user-attachments/assets/0a7f4c95-0d6e-43f0-b28f-6f7e953e0362
 | ![A Pit with six people listening together](media/pit.jpg)<br>**Pits.** Everyone hears the same song at the same moment. | ![Profile with ready-made looks beside it](media/profile.jpg)<br>**Profiles.** Pick a ready-made look or change every color yourself. |
 | ![Search results for an artist](media/search.jpg)<br>**Search.** Songs, albums and artists, or paste a YouTube link. | ![One window cut into slices of five themes](media/themes.jpg)<br>**Themes.** Requiem, Gothic, Sajé, White Mode, VYR and more. |
 
-<sub>The artists, songs and people in these pictures are made up.</sub>
+<sub>The profiles shown are made up. Artists, songs and covers belong to their owners, who aren't affiliated with Requiem.</sub>
 
 ## Download and install
 
