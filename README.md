@@ -12,9 +12,7 @@ A dark, gothic music player for Windows. Search any song, build playlists, follo
 
 Windows 10 and 11
 
-[![Watch the Requiem trailer](media/trailer.webp)](media/requiem-trailer.mp4)
-
-[**Watch the trailer with sound**](media/requiem-trailer.mp4) (1 minute)
+https://github.com/user-attachments/assets/0a7f4c95-0d6e-43f0-b28f-6f7e953e0362
 
 </div>
 
