@@ -6,11 +6,11 @@
 
 *Sound beyond silence.*
 
-A dark, gothic music player for Windows. Search any song, build playlists, follow the lyrics and listen with friends. Free.
+A dark, gothic music player for Windows and Android. Search any song, build playlists, follow the lyrics and listen with friends. Free.
 
-### [Download the latest version](https://github.com/Vyrzou/Requiem-App/releases/latest)
+### [Download for Windows](https://github.com/Vyrzou/Requiem-App/releases/latest) &nbsp;·&nbsp; [Download for Android](https://github.com/Vyrzou/Requiem-App/releases?q=android)
 
-Windows 10 and 11
+Windows 10 and 11 &nbsp;·&nbsp; Android 10 and newer
 
 https://github.com/user-attachments/assets/184f2d58-3626-4766-bf2e-a953654fc8b7
 
@@ -28,6 +28,8 @@ https://github.com/user-attachments/assets/184f2d58-3626-4766-bf2e-a953654fc8b7
 
 ## Download and install
 
+### Windows
+
 1. Open the [**Releases page**](https://github.com/Vyrzou/Requiem-App/releases/latest).
 2. Download one of these:
    - **`Requiem-Setup-x.y.z.exe`** (recommended). Installs in a few seconds and keeps itself up to date. No admin rights needed.
@@ -35,6 +37,21 @@ https://github.com/user-attachments/assets/184f2d58-3626-4766-bf2e-a953654fc8b7
 3. Run it. If Windows shows **"Windows protected your PC"**, click **More info**, then **Run anyway**. You see this because Requiem isn't code-signed: a signing certificate costs money every year.
 
 **You need:** Windows 10 or 11 (64-bit), and internet for streaming.
+
+### Android
+
+1. On your phone, open the [**Android releases**](https://github.com/Vyrzou/Requiem-App/releases?q=android) and download **`Requiem-Android-x.y.z.apk`** from the top one.
+2. Open the file. Android asks you to allow installs from your browser the first time.
+3. New versions download by themselves. Press **Update** when it appears at the top of Home.
+
+Most of what's below works on the phone too. What's different:
+
+- **YouTube songs pause** when the screen goes off or you switch apps. Music saved on your phone keeps playing, with controls on the lock screen.
+- **The equalizer** only changes music saved on your phone.
+- **Discord status and the taskbar widget** are only on Windows.
+- **Your PC playlists** can come along: **Settings → Bring your PC library**.
+
+**You need:** Android 10 or newer, and internet for streaming.
 
 ## What it does
 
@@ -132,6 +149,8 @@ It only sits in empty taskbar space, so a very full taskbar leaves no room for i
 <summary><b>How do I update?</b></summary>
 
 Press the **Update** button when it appears at the bottom of the sidebar, or check by hand in **Settings → Updates**. Your playlists and settings stay. The portable version opens the download page instead.
+
+On Android, the **Update** button is at the top of Home, and Android asks you to confirm.
 </details>
 
 <details>
