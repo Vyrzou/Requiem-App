@@ -8,7 +8,7 @@
 
 A dark, gothic music player for Windows and Android. Search any song, build playlists, follow the lyrics and listen with friends. Free.
 
-<a href="https://github.com/Vyrzou/Requiem-App/releases/download/v1.0.62/Requiem-Setup-1.0.62.exe"><img src="media/get-windows.svg" width="250" height="56" alt="Download for Windows"></a>&nbsp;&nbsp;<a href="https://github.com/Vyrzou/Requiem-App/releases/download/android-v1.0.1/Requiem-Android-1.0.1.apk"><img src="media/get-android.svg" width="250" height="56" alt="Download for Android"></a>
+<a href="https://github.com/Vyrzou/Requiem-App/releases/download/v1.0.62/Requiem-Setup-1.0.62.exe"><img src="media/get-windows.svg" width="250" height="56" alt="Download for Windows"></a>&nbsp;&nbsp;<a href="https://github.com/Vyrzou/Requiem-App/releases/download/android-v1.0.2/Requiem-Android-1.0.2.apk"><img src="media/get-android.svg" width="250" height="56" alt="Download for Android"></a>
 
 Windows 10 and 11 &nbsp;·&nbsp; Android 10 and newer
 
@@ -39,7 +39,7 @@ It installs in a few seconds and keeps itself up to date. No admin rights needed
 
 ### Android
 
-1. On your phone, [**download Requiem for Android**](https://github.com/Vyrzou/Requiem-App/releases/download/android-v1.0.1/Requiem-Android-1.0.1.apk).
+1. On your phone, [**download Requiem for Android**](https://github.com/Vyrzou/Requiem-App/releases/download/android-v1.0.2/Requiem-Android-1.0.2.apk).
 2. Open the file. Android asks you to allow installs from your browser the first time.
 3. New versions download by themselves. Press **Update** when it appears at the top of Home.
 
