@@ -33,7 +33,7 @@ https://github.com/user-attachments/assets/184f2d58-3626-4766-bf2e-a953654fc8b7
 1. [**Download Requiem for Windows**](https://github.com/Vyrzou/Requiem-App/releases/download/v1.0.62/Requiem-Setup-1.0.62.exe).
 2. Run it. If Windows shows **"Windows protected your PC"**, click **More info**, then **Run anyway**. You see this because Requiem isn't code-signed: a signing certificate costs money every year.
 
-It installs in a few seconds and keeps itself up to date. No admin rights needed. Rather not install anything? Get the [**portable version**](https://github.com/Vyrzou/Requiem-App/releases/download/v1.0.61/Requiem-Portable-1.0.61.exe), a single file that runs on its own, for example from a USB stick.
+It installs in a few seconds and keeps itself up to date. No admin rights needed. Rather not install anything? Get the [**portable version**](https://github.com/Vyrzou/Requiem-App/releases/download/v1.0.62/Requiem-Portable-1.0.62.exe), a single file that runs on its own, for example from a USB stick.
 
 **You need:** Windows 10 or 11 (64-bit), and internet for streaming.
 
