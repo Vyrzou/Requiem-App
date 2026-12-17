@@ -1,0 +1,32 @@
+# Points the README's download buttons at the newest Windows and Android files whenever a release is published.
+name: Download links
+on:
+  release:
+    types: [published, edited]
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: download-links
+jobs:
+  links:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - env:
+          GH_TOKEN: ${{ github.token }}
+          R: repos/${{ github.repository }}
+        run: |
+          set -eu
+          file() { gh api "$R/releases/$1" --jq ".assets[].browser_download_url" | grep -E "/$2$" | head -1 || true; }
+          point() { if [ -n "$2" ]; then sed -i -E "s#https://github\.com/[^/]+/[^/]+/releases/download/[^/]+/$1#$2#g" README.md; fi; }
+          android=$(gh api "$R/git/matching-refs/tags/android-v" --jq '.[].ref' | sed 's#refs/tags/##' | sort -V | tail -1)
+          point 'Requiem-Setup-[0-9.]+\.exe' "$(file latest 'Requiem-Setup-[0-9.]+\.exe')"
+          point 'Requiem-Portable-[0-9.]+\.exe' "$(file latest 'Requiem-Portable-[0-9.]+\.exe')"
+          point 'Requiem-Android-[0-9.]+\.apk' "$(file "tags/$android" 'Requiem-Android-[0-9.]+\.apk')"
+          git diff --quiet && exit 0
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -am 'README: newest download links'
+          git push

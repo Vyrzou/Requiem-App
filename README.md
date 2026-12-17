@@ -8,7 +8,7 @@
 
 A dark, gothic music player for Windows and Android. Search any song, build playlists, follow the lyrics and listen with friends. Free.
 
-### [Download for Windows](https://github.com/Vyrzou/Requiem-App/releases/latest) &nbsp;·&nbsp; [Download for Android](https://github.com/Vyrzou/Requiem-App/releases?q=android)
+<a href="https://github.com/Vyrzou/Requiem-App/releases/download/v1.0.62/Requiem-Setup-1.0.62.exe"><img src="media/get-windows.svg" width="250" height="56" alt="Download for Windows"></a>&nbsp;&nbsp;<a href="https://github.com/Vyrzou/Requiem-App/releases/download/android-v1.0.1/Requiem-Android-1.0.1.apk"><img src="media/get-android.svg" width="250" height="56" alt="Download for Android"></a>
 
 Windows 10 and 11 &nbsp;·&nbsp; Android 10 and newer
 
@@ -30,17 +30,16 @@ https://github.com/user-attachments/assets/184f2d58-3626-4766-bf2e-a953654fc8b7
 
 ### Windows
 
-1. Open the [**Releases page**](https://github.com/Vyrzou/Requiem-App/releases/latest).
-2. Download one of these:
-   - **`Requiem-Setup-x.y.z.exe`** (recommended). Installs in a few seconds and keeps itself up to date. No admin rights needed.
-   - **`Requiem-Portable-x.y.z.exe`**. A single file that runs without installing, for example from a USB stick.
-3. Run it. If Windows shows **"Windows protected your PC"**, click **More info**, then **Run anyway**. You see this because Requiem isn't code-signed: a signing certificate costs money every year.
+1. [**Download Requiem for Windows**](https://github.com/Vyrzou/Requiem-App/releases/download/v1.0.62/Requiem-Setup-1.0.62.exe).
+2. Run it. If Windows shows **"Windows protected your PC"**, click **More info**, then **Run anyway**. You see this because Requiem isn't code-signed: a signing certificate costs money every year.
+
+It installs in a few seconds and keeps itself up to date. No admin rights needed. Rather not install anything? Get the [**portable version**](https://github.com/Vyrzou/Requiem-App/releases/download/v1.0.62/Requiem-Portable-1.0.62.exe), a single file that runs on its own, for example from a USB stick.
 
 **You need:** Windows 10 or 11 (64-bit), and internet for streaming.
 
 ### Android
 
-1. On your phone, open the [**Android releases**](https://github.com/Vyrzou/Requiem-App/releases?q=android) and download **`Requiem-Android-x.y.z.apk`** from the top one.
+1. On your phone, [**download Requiem for Android**](https://github.com/Vyrzou/Requiem-App/releases/download/android-v1.0.1/Requiem-Android-1.0.1.apk).
 2. Open the file. Android asks you to allow installs from your browser the first time.
 3. New versions download by themselves. Press **Update** when it appears at the top of Home.
 
@@ -52,6 +51,8 @@ Most of what's below works on the phone too. What's different:
 - **Your PC playlists** can come along: **Settings → Bring your PC library**.
 
 **You need:** Android 10 or newer, and internet for streaming.
+
+Older versions are on the [Releases page](https://github.com/Vyrzou/Requiem-App/releases).
 
 ## What it does
 
