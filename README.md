@@ -20,9 +20,11 @@ https://github.com/user-attachments/assets/54c05e8d-5b77-48dd-8379-1c6b40f55d29
 
 | | |
 |---|---|
-| ![Home page with top artist, quick picks and playlists](media/home.jpg)<br>**Home.** Your top artist, quick picks, mixes and playlists, with more as you scroll. | ![Full-screen lyrics next to the album cover](media/lyrics.jpg)<br>**Lyrics.** They move along with the song, full screen if you like. |
-| ![A Pit with six people listening together](media/pit.jpg)<br>**Pits.** Everyone hears the same song at the same moment. | ![Profile with ready-made looks beside it](media/profile.jpg)<br>**Profiles.** Pick a ready-made look or change every color yourself. |
-| ![Search results for an artist](media/search.jpg)<br>**Search.** Songs, albums and artists, or paste a YouTube link. | ![One window cut into slices of five themes](media/themes.jpg)<br>**Themes.** Requiem, Gothic, Sajé, White Mode, VYR and more. |
+| ![Home page with top artist, sounds and quick picks](media/home.jpg)<br>**Home.** Your top artist, quick picks, mixes and playlists, with more as you scroll. | ![Discover page with playlists and how well each one matches](media/discover.jpg)<br>**Discover.** Playlists other listeners made, scored by how well they match you. |
+| ![Dream pop songs found by searching for the genre](media/search.jpg)<br>**Search.** Songs, albums, artists, or a whole genre like dream pop. | ![Full-screen lyrics next to the album cover](media/lyrics.jpg)<br>**Lyrics.** They move along with the song, full screen if you like. |
+| ![A Pit with six people listening together](media/pit.jpg)<br>**Pits.** Everyone hears the same song at the same moment, and brings their pet. | ![A white cat, a lilac cat, a sheep and a ram](media/pets.jpg)<br>**Pets.** A small cat, sheep or ram that lives in your Requiem. |
+| ![Profile with ready-made looks beside it](media/profile.jpg)<br>**Profiles.** Pick a ready-made look or change every color yourself. | ![One profile cut into slices of five growing frames](media/frames.jpg)<br>**Growing frames.** Roses, tentacles, chains, a garden or stars around your profile. |
+| ![One window cut into slices of five themes](media/themes.jpg)<br>**Themes.** Requiem, Gothic, Sajé, White Mode, VYR and more. | ![Home, Library and the player on Android](media/android.jpg)<br>**Android.** Its own layout, made for a phone. |
 
 <sub>The profiles shown are made up. Artists, songs and covers belong to their owners, who aren't affiliated with Requiem.</sub>
 
@@ -45,10 +47,10 @@ It installs in a few seconds and keeps itself up to date. No admin rights needed
 
 Most of what's below works on the phone too. What's different:
 
-- **YouTube songs pause** when the screen goes off or you switch apps. Music saved on your phone keeps playing, with controls on the lock screen.
+- **YouTube songs pause** when the screen goes off or you switch apps. The **Screen off** button can carry on in YouTube Music or Spotify instead. Music saved on your phone keeps playing, with controls on the lock screen.
 - **The equalizer** only changes music saved on your phone.
-- **Discord status and the taskbar widget** are only on Windows.
-- **Your PC playlists** can come along: **Settings → Bring your PC library**.
+- **Pets, Discord status and the taskbar widget** are only on Windows.
+- **Your PC playlists** can come along: sign in to the same Requiem account on both and turn on **Same playlists on your PC and phone** in Settings. No account? Use **Settings → Bring your PC library**.
 
 **You need:** Android 10 or newer, and internet for streaming.
 
@@ -58,18 +60,22 @@ Older versions are on the [Releases page](https://github.com/Vyrzou/Requiem-App/
 
 ### Play
 - **Search** songs, albums and artists, or paste a YouTube video or playlist link. Sort results by popular, newest, most played and more.
+- **Search by genre.** Type a kind of music, like dream pop, phonk or jersey club, and get songs picked from playlists its fans made.
 - **Crossfade, shuffle, repeat, speed, sleep timer** and a 6-band equalizer with presets.
 - **Up next** holds up to 1000 songs. Drag them into any order, even the one that's playing.
 - **Synced lyrics**, with a full-screen view that blends into the album cover.
 - **Your own music.** Drop MP3, M4A, FLAC, WAV, OGG or Opus files into `Documents\Requiem Music`. They play without internet.
 
 ### Discover
+- **Playlists that match you.** Playlists other listeners made, each with a score for how well it fits what you play. Paste a playlist link to check its score too.
 - **Daily Discover** finds new songs like the ones you love, every day. **Forgotten Favorites** brings back old ones.
 - **Autoplay** carries on with similar songs when your queue ends.
 - **AI music filter.** Leaves artists that look mass-made or AI-generated out of suggestions. Choose Off, Balanced or Strict in Settings.
 
 ### Your library
+- **Same playlists on PC and phone.** Sign in on both and turn it on in Settings: playlists, folders and likes stay the same.
 - **Liked Songs by genre or artist.** Songs sort themselves, and you can jump straight to any artist.
+- **Sort a playlist** by newest added, title, artist or your own order.
 - **Playlist converter.** Paste a public link from Spotify, Apple Music, YouTube, Deezer, Tidal, Amazon Music, Pandora, SoundCloud, Audiomack or Bandcamp, or a plain list of songs.
 - **Share a playlist** with a short code. Paste it into Requiem and the playlist opens, cover included.
 - **Song notes.** Right-click a song to leave a note on it, and read what other listeners wrote.
@@ -79,9 +85,11 @@ These need a free Requiem account: just a username and password, no email.
 
 - **Pits: listen together.** Press the people button next to the volume and choose **Start a Pit**. Friends join from your invite, a 6-letter code or your Discord status. Anyone can add songs, and the host can stay in control.
 - **Profiles.** Pictures, GIFs or video, name styles, frames, your own colors, and panels you can move or hide. You choose who can see it.
+- **Growing frames.** Vines, tentacles, cobwebs, chains, a garden or stars that grow around your picture, header and panels.
 - **Friends and messages.** See what friends are playing, chat, and send songs or whole playlists.
 
 ### On your PC
+- **Pets.** Pick a cat, sheep or ram in **Settings → Pet**, name it and choose its colors. It wanders around the window, plays with your mouse and can be petted or picked up. In a Pit, everyone's pet shows up.
 - **Discord status.** Shows the song, artist, cover and progress, with a **Get song** button, and **Join Pit** while you're in one.
 - **Taskbar widget.** A small player on the Windows taskbar: hover for controls, scroll for volume.
 - **Themes, fonts and colors**, plus **Lighter visuals** for older PCs and **Data saver** for slow internet.
@@ -162,9 +170,9 @@ Playlists, likes and settings are in `%APPDATA%\Requiem`. Uninstall from **Windo
 
 ## Privacy
 
-Your library stays on your PC, and you can play music without an account.
+Your library stays on your PC unless you turn on syncing, and you can play music without an account.
 
-An account is only for the social parts. It keeps your profile, the playlists you choose to show, who you follow, your messages, and what you're playing on Requiem's server (`social.vyrzou.com`), and you decide who can see your profile. Passwords are never stored as plain text.
+An account is only for the social parts. It keeps your profile, the playlists you choose to show, your library if you turn on syncing, who you follow, your messages, and what you're playing on Requiem's server (`social.vyrzou.com`), and you decide who can see your profile. Passwords are never stored as plain text.
 
 To find and play music, Requiem also talks to services such as YouTube, Apple, Deezer, MusicBrainz, LRCLIB and lyrics.ovh, the playlist pages you paste, GitHub for updates, and the Discord app on your own PC.
 
