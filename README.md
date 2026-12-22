@@ -12,7 +12,7 @@ A dark, gothic music player for Windows and Android. Search any song, build play
 
 Windows 10 and 11 &nbsp;·&nbsp; Android 10 and newer
 
-https://github.com/user-attachments/assets/184f2d58-3626-4766-bf2e-a953654fc8b7
+https://github.com/user-attachments/assets/54c05e8d-5b77-48dd-8379-1c6b40f55d29
 
 </div>
 
